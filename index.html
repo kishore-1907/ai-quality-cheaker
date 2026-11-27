@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Quality Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">🤖</div>
+            <h1>AI Prompt Quality Checker</h1>
+            <p>Evaluate your AI prompts and improve your prompt engineering skills.</p>
+        </header>
+
+        <main>
+
+            <section class="input-section">
+                <h2>✍️ Enter Your AI Prompt</h2>
+
+                <textarea id="promptInput"
+                    placeholder="Enter or paste your AI prompt here..."></textarea>
+
+                <p id="errorMessage"></p>
+
+                <div class="button-group">
+                    <button id="checkBtn">🔍 Check Prompt</button>
+                    <button id="sampleBtn">📄 Load Sample Prompt</button>
+                    <button id="clearBtn">🗑️ Clear</button>
+                </div>
+            </section>
+
+            <section class="result-section" id="resultSection">
+
+                <h2>📊 Prompt Analysis Results</h2>
+
+                <div class="score-card">
+                    <h3>Your Prompt Score</h3>
+                    <div class="score">
+                        <span id="score">0</span>
+                        <small>/100</small>
+                    </div>
+
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+
+                    <h3 id="rating">Waiting for analysis...</h3>
+                </div>
+
+                <h3 class="component-heading">Prompt Components</h3>
+
+                <div class="components">
+
+                    <div class="component" id="role">
+                        <span>👤 Role</span>
+                        <span class="status">❌</span>
+                        <span class="marks">0/20</span>
+                    </div>
+
+                    <div class="component" id="task">
+                        <span>🎯 Task</span>
+                        <span class="status">❌</span>
+                        <span class="marks">0/20</span>
+                    </div>
+
+                    <div class="component" id="context">
+                        <span>📚 Context</span>
+                        <span class="status">❌</span>
+                        <span class="marks">0/20</span>
+                    </div>
+
+                    <div class="component" id="constraints">
+                        <span>⚙️ Constraints</span>
+                        <span class="status">❌</span>
+                        <span class="marks">0/20</span>
+                    </div>
+
+                    <div class="component" id="output">
+                        <span>📋 Output Format</span>
+                        <span class="status">❌</span>
+                        <span class="marks">0/20</span>
+                    </div>
+
+                </div>
+
+                <div class="suggestions">
+                    <h3>💡 Improvement Suggestions</h3>
+                    <ul id="suggestionList">
+                        <li>Check your prompt to get improvement suggestions.</li>
+                    </ul>
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© 2026 AI Prompt Quality Checker | Designed for College Students</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
